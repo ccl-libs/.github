@@ -1,7 +1,7 @@
 # Common C/C++ Libraries
 
 > [!NOTE]
-> Looking for the Brazilian Portuguese version? [Read it here](./PT-BR/README.md).
+> Procurando a versão em português brasileiro? [Leia aqui](./PT-BR/README.md).
 
 **Common C/C++ Libraries (CCL)** is an independent collection of lightweight, reusable and general-purpose libraries for C and C++.
 
